@@ -1,0 +1,36 @@
+# Virtual env and caches
+.venv
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+# Local env (never bake into image)
+.env
+.env.*
+!.env.example
+
+# Git and IDE
+.git
+.gitignore
+.directory
+*.swp
+*.swo
+*~
+
+# Docs and dev (optional: remove if you need them in image)
+*.md
+LICENSE
+
+# Tests (not needed in production image)
+tests
+**/tests
+
+# Build artifacts
+build
+dist
+*.egg-info
+.eggs
